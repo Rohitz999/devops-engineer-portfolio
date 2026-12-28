@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Rohit — DevOps · Cloud · AIOps · MLOps Portfolio
 
 Premium, futuristic **full-3D** portfolio built with React, Vite, TypeScript, Tailwind CSS, React Three Fiber, Framer Motion.
@@ -41,3 +42,7 @@ Deploy the `dist/` folder to Vercel, Netlify, Cloudflare Pages, S3 + CloudFront,
 ## Stack
 
 React 19 · Vite · TypeScript · Tailwind CSS v4 · Three.js · React Three Fiber · Drei · Framer Motion · Lucide Icons
+=======
+# devops-engineer-portfolio
+A modern 3D interactive DevOps Engineer portfolio showcasing my expertise in AWS Cloud, DevOps, Kubernetes, Docker, CI/CD, Infrastructure Automation, Cloud Architecture, and production deployments. Built with React, TypeScript, Three.js, and Framer Motion.
+>>>>>>> 8ea2b9056123ad930288fd5438bd3844ff9e4254
